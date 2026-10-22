@@ -48,6 +48,7 @@ import floorplanImg from "../assets/denah-tipe-30-72.jpg";
                 alt="Denah arsitektur Tipe 30/72 TerAs Bahagia 2 Kamar Tidur"
                 src={floorplanImg}
                 loading="lazy"
+                decoding="async"
               />
               <span class="absolute bottom-3 right-3 bg-primary/90 text-on-primary text-xs font-semibold px-2.5 py-1 rounded-md flex items-center gap-1 shadow-sm group-hover:bg-secondary transition-colors">
                 <span class="material-symbols-outlined text-sm">zoom_in</span>
@@ -80,54 +81,59 @@ import floorplanImg from "../assets/denah-tipe-30-72.jpg";
       </div>
 
       <!-- Card 2: Material Specifications -->
-      <div class="reveal delay-200 card-interactive bg-surface-container-lowest rounded-2xl p-6 border border-outline-variant shadow-sm flex flex-col justify-between">
-        <div>
+      <div class="reveal delay-200 card-interactive bg-primary text-on-primary rounded-2xl p-6 border-2 border-secondary/50 shadow-lg flex flex-col justify-between relative overflow-hidden">
+        <div class="absolute -top-24 -right-24 w-48 h-48 bg-secondary/20 rounded-full blur-2xl pointer-events-none"></div>
+
+        <div class="relative z-10">
           <div class="flex items-center justify-between mb-4">
-            <span class="px-3 py-1 bg-surface-container text-primary text-label-sm font-label-sm rounded-full font-semibold">
+            <span class="px-3 py-1 bg-white/15 text-secondary-fixed border border-white/20 text-label-sm font-label-sm rounded-full font-semibold">
               Struktur Bangunan
             </span>
-            <span class="text-label-sm font-label-sm text-secondary font-semibold">Standar PUPR</span>
+            <span class="text-label-sm font-label-sm text-secondary-fixed font-bold flex items-center gap-1.5">
+              <span class="material-symbols-outlined text-base">verified</span>
+              Standar PUPR
+            </span>
           </div>
-          <h3 class="text-headline-sm font-headline-sm text-primary mb-2">Ketahanan Material Premium</h3>
-          <p class="text-body-sm font-body-sm text-on-surface-variant mb-6">Dibangun dengan pengawasan ketat memastikan konstruksi awet puluhan tahun.</p>
+          <h3 class="text-headline-sm font-headline-sm text-white mb-2 font-bold">Ketahanan Material Premium</h3>
+          <p class="text-body-sm font-body-sm text-white/80 mb-6 leading-relaxed">Dibangun dengan pengawasan ketat memastikan konstruksi awet puluhan tahun.</p>
 
           <!-- 3 Icon Rows -->
           <div class="space-y-4">
-            <div class="flex items-center gap-3.5 p-3 rounded-xl bg-surface-container-low/60 border border-outline-variant/40">
-              <div class="w-11 h-11 rounded-full bg-secondary-container flex items-center justify-center shrink-0 text-on-secondary-container">
+            <div class="flex items-center gap-3.5 p-3.5 rounded-xl bg-white/10 border border-white/15 hover:bg-white/15 transition-colors">
+              <div class="w-11 h-11 rounded-full bg-secondary-fixed flex items-center justify-center shrink-0 text-primary font-bold shadow-xs">
                 <span class="material-symbols-outlined text-xl">view_column</span>
               </div>
               <div>
-                <h4 class="text-title-md font-title-md text-on-surface font-semibold">Dinding Bata Ringan</h4>
-                <p class="text-body-sm font-body-sm text-on-surface-variant">Kedap suara antar unit, plester, aci, cat berkelas.</p>
+                <h4 class="text-title-md font-title-md text-white font-semibold">Dinding Bata Ringan</h4>
+                <p class="text-body-sm font-body-sm text-white/75">Kedap suara antar unit, plester, aci, cat berkelas.</p>
               </div>
             </div>
 
-            <div class="flex items-center gap-3.5 p-3 rounded-xl bg-surface-container-low/60 border border-outline-variant/40">
-              <div class="w-11 h-11 rounded-full bg-secondary-container flex items-center justify-center shrink-0 text-on-secondary-container">
+            <div class="flex items-center gap-3.5 p-3.5 rounded-xl bg-white/10 border border-white/15 hover:bg-white/15 transition-colors">
+              <div class="w-11 h-11 rounded-full bg-secondary-fixed flex items-center justify-center shrink-0 text-primary font-bold shadow-xs">
                 <span class="material-symbols-outlined text-xl">roofing</span>
               </div>
               <div>
-                <h4 class="text-title-md font-title-md text-on-surface font-semibold">Rangka Baja Ringan & Genteng Beton</h4>
-                <p class="text-body-sm font-body-sm text-on-surface-variant">Kuat tahan rayap, tahan panas & cuaca ekstrem.</p>
+                <h4 class="text-title-md font-title-md text-white font-semibold">Rangka Baja Ringan & Genteng Beton</h4>
+                <p class="text-body-sm font-body-sm text-white/75">Kuat tahan rayap, tahan panas & cuaca ekstrem.</p>
               </div>
             </div>
 
-            <div class="flex items-center gap-3.5 p-3 rounded-xl bg-surface-container-low/60 border border-outline-variant/40">
-              <div class="w-11 h-11 rounded-full bg-secondary-container flex items-center justify-center shrink-0 text-on-secondary-container">
+            <div class="flex items-center gap-3.5 p-3.5 rounded-xl bg-white/10 border border-white/15 hover:bg-white/15 transition-colors">
+              <div class="w-11 h-11 rounded-full bg-secondary-fixed flex items-center justify-center shrink-0 text-primary font-bold shadow-xs">
                 <span class="material-symbols-outlined text-xl">water</span>
               </div>
               <div>
-                <h4 class="text-title-md font-title-md text-on-surface font-semibold">Saluran Drainase Beton U-Ditch</h4>
-                <p class="text-body-sm font-body-sm text-on-surface-variant">Sistem drainase tertutup rapi anti-genangan banjir.</p>
+                <h4 class="text-title-md font-title-md text-white font-semibold">Saluran Drainase Beton U-Ditch</h4>
+                <p class="text-body-sm font-body-sm text-white/75">Sistem drainase tertutup rapi anti-genangan banjir.</p>
               </div>
             </div>
           </div>
         </div>
 
-        <div class="mt-6 pt-4 border-t border-outline-variant/40 flex justify-between items-center text-body-sm">
-          <span class="text-on-surface-variant">Garansi Konstruksi</span>
-          <span class="font-semibold text-secondary">Masa Retensi Developer</span>
+        <div class="mt-6 pt-4 border-t border-white/15 flex justify-between items-center text-body-sm relative z-10">
+          <span class="text-white/75">Garansi Konstruksi</span>
+          <span class="font-bold text-secondary-fixed">Masa Retensi Developer</span>
         </div>
       </div>
 

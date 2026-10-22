@@ -1,6 +1,5 @@
 ---
-import { Image } from "astro:assets";
-import logoImg from "../assets/logo-teras-bahagia.png";
+import { logoDataUri } from "../data/logoDataUri";
 
 const waLink =
   "https://wa.me/6281517258271?text=Halo%20Teras%20Bahagia,%20saya%20ingin%20konsultasi%20KPR%20FLPP";
@@ -23,11 +22,12 @@ const tiktokLink = "https://tiktok.com/@terasbahagiaofficial";
         href="/"
         aria-label="TerAs Bahagia Beranda"
       >
-        <Image
-          src={logoImg}
+        <img
+          src={logoDataUri}
           alt="Logo TerAs Bahagia"
           class="h-14 md:h-16 w-auto object-contain transition-transform duration-200 group-hover:scale-105"
-          loading="eager"
+          width="130"
+          height="140"
           decoding="async"
         />
       </a>
