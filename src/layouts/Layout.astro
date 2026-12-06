@@ -1,5 +1,5 @@
 ---
-import '../styles/global.css';
+import "../styles/global.css";
 
 interface Props {
   title?: string;
@@ -8,7 +8,7 @@ interface Props {
 
 const {
   title = "TerAs Bahagia - Hunian American Style 30/72 Subsidi FLPP Serang",
-  description = "Awal Kebahagiaan Keluarga Anda. Kawasan Mandiri ±10 Hektar di Sindangheula, Serang. Rumah subsidi Tipe 30/72 Fasad Modern American Style, All-In Rp 2 Juta terima kunci, angsuran flat mulai Rp 1.072.300/bulan."
+  description = "Awal Kebahagiaan Keluarga Anda. Kawasan Mandiri ±10 Hektar di Sindangheula, Serang. Rumah subsidi Tipe 30/72 Fasad Modern American Style, All-In Rp 2 Juta terima kunci, angsuran flat mulai Rp 1.072.300/bulan.",
 } = Astro.props;
 ---
 
@@ -20,7 +20,12 @@ const {
     <meta name="color-scheme" content="only light" />
     <meta name="supported-color-schemes" content="light" />
     <link rel="icon" type="image/png" href="/logo-teras-bahagia.png" />
-    <link rel="preload" as="image" href="/images/hero-cluster.jpg" fetchpriority="high" />
+    <link
+      rel="preload"
+      as="image"
+      href="/images/hero-cluster.jpg"
+      fetchpriority="high"
+    />
     <meta name="generator" content={Astro.generator} />
 
     <!-- Google Fonts: Inter & Plus Jakarta Sans -->
@@ -40,7 +45,10 @@ const {
     <!-- SEO & Metadata -->
     <title>{title}</title>
     <meta name="description" content={description} />
-    <meta name="keywords" content="rumah subsidi serang, teras bahagia, rumah flpp serang, sindangheula, rumah american style banten, kpr flpp bni bsn, rumah murah serang banten" />
+    <meta
+      name="keywords"
+      content="rumah subsidi serang, teras bahagia, rumah flpp serang, sindangheula, rumah american style banten, kpr flpp bni bsn, rumah murah serang banten"
+    />
     <meta name="robots" content="index, follow" />
     <meta name="theme-color" content="#003820" />
     <link rel="canonical" href="https://terasbahagia.com/" />
@@ -84,23 +92,55 @@ const {
         }
       }
     </script>
-    <script is:inline>document.documentElement.classList.add('js');</script>
+    <script is:inline>
+      document.documentElement.classList.add("js");
+    </script>
 
     <!-- Meta Pixel Code -->
     <script is:inline>
-    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-    n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
-    n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
-    t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
-    document,'script','https://connect.facebook.net/en_US/fbevents.js');
-    fbq('init', '1148139177369392');
-    fbq('track', 'PageView');
-    document.addEventListener('click', function (e) {
-      var a = e.target.closest('a[href*="wa.me"], a[href*="api.whatsapp.com"]');
-      if (a) fbq('track', 'Contact', { content_name: (a.innerText || '').trim().slice(0, 50) });
-    });
+      !(function (f, b, e, v, n, t, s) {
+        if (f.fbq) return;
+        n = f.fbq = function () {
+          n.callMethod
+            ? n.callMethod.apply(n, arguments)
+            : n.queue.push(arguments);
+        };
+        if (!f._fbq) f._fbq = n;
+        n.push = n;
+        n.loaded = !0;
+        n.version = "2.0";
+        n.queue = [];
+        t = b.createElement(e);
+        t.async = !0;
+        t.src = v;
+        s = b.getElementsByTagName(e)[0];
+        s.parentNode.insertBefore(t, s);
+      })(
+        window,
+        document,
+        "script",
+        "https://connect.facebook.net/en_US/fbevents.js",
+      );
+      fbq("init", "1148139177369392");
+      fbq("track", "PageView");
+      document.addEventListener("click", function (e) {
+        var a = e.target.closest(
+          'a[href*="wa.me"], a[href*="api.whatsapp.com"]',
+        );
+        if (a)
+          fbq("track", "Contact", {
+            content_name: (a.innerText || "").trim().slice(0, 50),
+          });
+      });
     </script>
-    <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1148139177369392&ev=PageView&noscript=1" /></noscript>
+    <noscript>
+      <img
+        height="1"
+        width="1"
+        style="display:none"
+        src="https://www.facebook.com/tr?id=1148139177369392&ev=PageView&noscript=1"
+      />
+    </noscript>
   </head>
   <body class="bg-surface-container-lowest text-on-surface antialiased font-body-md selection:bg-secondary-container selection:text-on-secondary-container">
     <!-- Scroll Progress Indicator Bar -->
@@ -120,7 +160,9 @@ const {
       aria-label="Gulir kembali ke atas"
       class="fixed bottom-24 right-5 sm:bottom-8 sm:right-8 z-40 w-11 h-11 rounded-full bg-primary/90 hover:bg-primary text-on-primary shadow-xl border border-outline-variant/30 backdrop-blur-md flex items-center justify-center opacity-0 translate-y-4 pointer-events-none transition-all duration-300 hover:scale-110 active:scale-95 cursor-pointer group"
     >
-      <span class="material-symbols-outlined text-2xl group-hover:-translate-y-0.5 transition-transform">keyboard_arrow_up</span>
+      <span class="material-symbols-outlined text-2xl group-hover:-translate-y-0.5 transition-transform">
+        keyboard_arrow_up
+      </span>
     </button>
 
     <script>
@@ -138,7 +180,7 @@ const {
             root: null,
             rootMargin: "0px 0px -40px 0px",
             threshold: 0.08,
-          }
+          },
         );
 
         document.querySelectorAll(".reveal:not(.is-visible)").forEach((el) => {
@@ -152,7 +194,9 @@ const {
 
       const handleScroll = () => {
         const scrollTop = window.scrollY || document.documentElement.scrollTop;
-        const docHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+        const docHeight =
+          document.documentElement.scrollHeight -
+          document.documentElement.clientHeight;
         const scrollPercent = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
 
         if (progressBar) {
@@ -161,11 +205,27 @@ const {
 
         if (scrollTopBtn) {
           if (scrollTop > 350) {
-            scrollTopBtn.classList.remove("opacity-0", "translate-y-4", "pointer-events-none");
-            scrollTopBtn.classList.add("opacity-100", "translate-y-0", "pointer-events-auto");
+            scrollTopBtn.classList.remove(
+              "opacity-0",
+              "translate-y-4",
+              "pointer-events-none",
+            );
+            scrollTopBtn.classList.add(
+              "opacity-100",
+              "translate-y-0",
+              "pointer-events-auto",
+            );
           } else {
-            scrollTopBtn.classList.remove("opacity-100", "translate-y-0", "pointer-events-auto");
-            scrollTopBtn.classList.add("opacity-0", "translate-y-4", "pointer-events-none");
+            scrollTopBtn.classList.remove(
+              "opacity-100",
+              "translate-y-0",
+              "pointer-events-auto",
+            );
+            scrollTopBtn.classList.add(
+              "opacity-0",
+              "translate-y-4",
+              "pointer-events-none",
+            );
           }
         }
       };
@@ -176,7 +236,7 @@ const {
         scrollTopBtn.addEventListener("click", () => {
           window.scrollTo({
             top: 0,
-            behavior: "smooth"
+            behavior: "smooth",
           });
         });
       }
